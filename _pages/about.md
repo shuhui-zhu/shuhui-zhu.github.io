@@ -50,7 +50,8 @@ Publications
       SIMPLE: Verifiable Student-Improvement Feedback for Pretraining-Time Learning by Teaching
     </p>
     <p style="margin-top: 0; margin-bottom: 5px;">
-      <i>Under review at ICLR, 2027</i> <br>
+      Ang Li, Yue Lin, Dan Qiao, Wenhao Li, <b>Shuhui Zhu</b>, Feifei Kou, Zhan Su, Prayag Tiwari, Hongyuan Zha, Baoxiang Wang
+      <i>ICLR, 2027</i> <br>
       <a href="https://openreview.net/forum?id=6INfgJbusG" style="color: #2E7F93;">Paper</a>
     </p>
     <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
