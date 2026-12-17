@@ -22,7 +22,6 @@ News
 <div class="news-scroll" markdown="1">
 
 * **December 2026**: Our paper [SIMPLE: Verifiable Student-Improvement Feedback for Pretraining-Time Learning by Teaching](https://openreview.net/forum?id=6INfgJbusG) was accepted to *The Fifteenth International Conference on Learning Representations* ([ICLR 2027](https://iclr.cc/Conferences/2027)).
-
 * **September 2026**: Our paper [The Reciprocity Gradient](https://arxiv.org/abs/2605.08323) was accepted to *The Fortieth Annual Conference on Neural Information Processing Systems* ([NeurIPS 2026](https://neurips.cc/Conferences/2026)).
 * **August 2026**: I will present our paper [Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents](https://arxiv.org/abs/2602.07777) at the [*Cooperative AI Summer School 2026*](https://www.cooperativeai.com/summer-school/summer-school-2026) in Toronto.
 * **July 2026**: I will present [Talk, Judge, Cooperate: Gossip-Driven Indirect Reciprocity in Self-Interested LLM Agents](https://arxiv.org/abs/2602.07777) at [*ICML 2026*](https://icml.cc/Conferences/2026) in Seoul.
@@ -56,25 +55,6 @@ Publications
     </p>
     <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
       We introduce SIMPLE, a framework for verifiable teaching feedback that derives utility from answer-masked likelihood gains in frozen students. Grounding and anti-hacking checks determine hint validity, while coverage correction penalizes events where no valid hint is available.
-    </p>
-  </div>
-</div>
-
-<div style="display: flex; align-items: center; margin-bottom: 20px; font-family: Garamond, serif;">
-  <div style="flex: 0 0 420px; margin-right: 20px;">
-    <img src="images/actionable_indeterminacy.png" alt="Paper Figure" width="420">
-  </div>
-  <div style="flex: 1;">
-    <p style="font-size: 20px; font-weight: bold; color: #000; margin-bottom: 5px;">
-      Ask, Relax, or Act? Evaluating Actionable Indeterminacy in LLM Preference Reasoning
-    </p>
-    <p style="margin-top: 0; margin-bottom: 5px;">
-      Ang Li, Yue Lin, Feifei Kou, Zhan Su, Prayag Tiwari, Wenhao Li, <b>Shuhui Zhu</b>, Hongyuan Zha, Baoxiang Wang<br>
-      <i>Preprint, 2026</i> <br>
-      <a href="https://arxiv.org/abs/2610.03102" style="color: #2E7F93;">Paper</a>
-    </p>
-    <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
-      We study when LLM agents facing indeterminate preferences should act, ask for clarification, or propose the cheapest permissible constraint relaxation. Using a solver-grounded benchmark of matched pairs across allocation, scheduling, apartment choice, and stable matching, we find that models often intervene even when a justified action exists, and that correct decisions do not guarantee usable questions or repairs.
     </p>
   </div>
 </div>
@@ -118,6 +98,25 @@ Publications
     </p>
     <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
       We introduce public gossip as a decentralized reputation mechanism that enables self-interested LLM agents to cooperate in mixed-motive settings. Building on this idea, our ALIGN framework uses hierarchical gossip to assess trustworthiness, sustain reciprocity, and reliably exclude defectors.
+    </p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; margin-bottom: 20px; font-family: Garamond, serif;">
+  <div style="flex: 0 0 420px; margin-right: 20px;">
+    <img src="images/actionable_indeterminacy.png" alt="Paper Figure" width="420">
+  </div>
+  <div style="flex: 1;">
+    <p style="font-size: 20px; font-weight: bold; color: #000; margin-bottom: 5px;">
+      Ask, Relax, or Act? Evaluating Actionable Indeterminacy in LLM Preference Reasoning
+    </p>
+    <p style="margin-top: 0; margin-bottom: 5px;">
+      Ang Li, Yue Lin, Feifei Kou, Zhan Su, Prayag Tiwari, Wenhao Li, <b>Shuhui Zhu</b>, Hongyuan Zha, Baoxiang Wang<br>
+      <i>Working Paper</i> <br>
+      <a href="https://arxiv.org/abs/2610.03102" style="color: #2E7F93;">Paper</a>
+    </p>
+    <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
+      We study when LLM agents facing indeterminate preferences should act, ask for clarification, or propose the cheapest permissible constraint relaxation. Using a solver-grounded benchmark of matched pairs across allocation, scheduling, apartment choice, and stable matching, we find that models often intervene even when a justified action exists, and that correct decisions do not guarantee usable questions or repairs.
     </p>
   </div>
 </div>
