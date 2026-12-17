@@ -50,7 +50,7 @@ Publications
       SIMPLE: Verifiable Student-Improvement Feedback for Pretraining-Time Learning by Teaching
     </p>
     <p style="margin-top: 0; margin-bottom: 5px;">
-      Ang Li, Yue Lin, Dan Qiao, Wenhao Li, <b>Shuhui Zhu</b>, Feifei Kou, Zhan Su, Prayag Tiwari, Hongyuan Zha, Baoxiang Wang
+      Ang Li, Yue Lin, Dan Qiao, Wenhao Li, <b>Shuhui Zhu</b>, Feifei Kou, Zhan Su, Prayag Tiwari, Hongyuan Zha, Baoxiang Wang<br>
       <i>ICLR, 2027</i> <br>
       <a href="https://openreview.net/forum?id=6INfgJbusG" style="color: #2E7F93;">Paper</a>
     </p>
@@ -99,6 +99,25 @@ Publications
     </p>
     <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
       We introduce public gossip as a decentralized reputation mechanism that enables self-interested LLM agents to cooperate in mixed-motive settings. Building on this idea, our ALIGN framework uses hierarchical gossip to assess trustworthiness, sustain reciprocity, and reliably exclude defectors.
+    </p>
+  </div>
+</div>
+
+<div style="display: flex; align-items: center; margin-bottom: 20px; font-family: Garamond, serif;">
+  <div style="flex: 0 0 420px; margin-right: 20px;">
+    <img src="images/wsro.png" alt="Paper Figure" width="420">
+  </div>
+  <div style="flex: 1;">
+    <p style="font-size: 20px; font-weight: bold; color: #000; margin-bottom: 5px;">
+      Weight-Space Response Oracles: Generalizing Program Equilibrium from Code to Neural Weights
+    </p>
+    <p style="margin-top: 0; margin-bottom: 5px;">
+      Yue Lin, Baoxiang Wang, Wenhao Li, Shaokui Wei, <b>Shuhui Zhu</b>, Ang Li, Hongyuan Zha<br>
+      <i>Working Paper</i> <br>
+      <a href="https://arxiv.org/abs/2612.26840" style="color: #2E7F93;">Paper</a>
+    </p>
+    <p style="font-size: 16px; line-height: 1.5; margin-top: 0">
+      We propose Weights as Policy, where agents commit to inspectable neural networks instead of symbolic code, and introduce Weight-Space Response Oracles to synthesize and edit neural policies against disclosed opponent mixtures. Our Function Equilibrium framework characterizes when inspecting weights can sustain cooperation, with exact semantic verification for feedforward ReLU networks.
     </p>
   </div>
 </div>
